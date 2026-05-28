@@ -1,0 +1,106 @@
+@font-face {
+    font-family: 'CursedTimer';
+    src: url('fonts/CursedTimer.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* --------------------------------------------------------------------------
+   Colour Scheme
+   -------------------------------------------------------------------------- */
+:root {
+    --headers: #EEEEEE;
+    --default-scr-clr: #F94F6D;
+    --losing-clr: #F94F6D;
+    --winning-clr: #047857;
+    --score-card-bg: #080001;
+    --background: #1B244A;
+    --btn-txt: #9AABD8;
+}
+
+body {
+    margin: 0;
+    text-align: center;
+    background: var(--background);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 0;
+}
+
+.heading {
+    padding: 50px 0 0 0;
+    margin: 20px auto;
+}
+
+h3 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 35px;
+    color: var(--headers);
+    margin: 0;
+}
+
+.score-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 155px;
+    height: 120px;
+    background: var(--score-card-bg);
+    border-radius: 5px;
+}
+
+.score-card p {
+    font-family: 'CursedTimer', monospace;
+    font-size: 90px;
+    font-style: Regular;
+    font-weight: 400;
+    line-height: 126px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--default-scr-clr);
+}
+
+.btn-container {
+    width: 155px;
+    height: 45px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0;
+    margin: 26px 0 0 0;
+}
+
+.score-btn {
+    width: 45px;
+    height: 45px;
+    font-family: 'CursedTimer', monospace;
+    font-size: 18px;
+    border: 2px solid var(--btn-txt);
+    border-radius: 5px;
+    background: transparent;
+    margin: 0;
+    color: var(--btn-txt);
+}
+
+.reset-container {
+    margin: 40px auto;
+}
+
+#reset-btn {
+    width: 120px;
+    height: 45px;
+    font-size: 18px;
+    font-weight: 400;
+    border-radius: 5px;
+    background-color: var(--winning-clr);
+    color: var(--headers);
+}
+
+.score-btn:focus, #reset-btn:focus {
+    outline: none;
+}
